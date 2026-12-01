@@ -1,0 +1,12 @@
+{
+  "hash": "df00d96eb039a5dc9409e08f0c7328e3",
+  "result": {
+    "engine": "jupyter",
+    "markdown": "---\ntitle: \"2026 Day 5\"\nauthor: \"Nathan Moore\"\nformat: html\neditor: visual\n---\n\n\nWrite the Puzzle explanation here\n\n::: {#2cbe8601 .cell execution_count=1}\n``` {.python .cell-code}\nwith open('data-2026-05.txt', 'r') as f:\n    inp = f.read().splitlines()\n```\n:::\n\n\nMaybe write an explanation of the solution approach here\n\n::: {#d4e066bd .cell execution_count=2}\n``` {.python .cell-code}\n# here's another python cell for good luck\n```\n:::\n\n\nPaste part two here\n\n",
+    "supporting": [
+      "2026-05_files"
+    ],
+    "filters": [],
+    "includes": {}
+  }
+}

@@ -4,7 +4,7 @@ title: Advent of Code 2026
 
 ## Solutions for 2026
 
-[Day 1](2026-01.qmd)
+[Day 1](2026-01.qmd) ⭐ ⭐
 
 1.  Find the three most common elements in a list
 2.  Find the three least common elements in the list
