@@ -2,7 +2,7 @@
   "hash": "7e4757d51d9e907a243745694cee2c58",
   "result": {
     "engine": "jupyter",
-    "markdown": "---\ntitle: \"2026 Day 9\"\nauthor: \"Nathan Moore\"\nformat: html\neditor: visual\n---\n\n\nWrite the Puzzle explanation here\n\n::: {#ac84e7e7 .cell execution_count=1}\n``` {.python .cell-code}\nwith open('data-2026-09.txt', 'r') as f:\n    inp = f.read().splitlines()\n```\n:::\n\n\nMaybe write an explanation of the solution approach here\n\n::: {#1eeb01eb .cell execution_count=2}\n``` {.python .cell-code}\n# here's another python cell for good luck\n```\n:::\n\n\nPaste part two here\n\n",
+    "markdown": "---\ntitle: \"2026 Day 9\"\nauthor: \"Nathan Moore\"\nformat: html\neditor: visual\n---\n\n\nWrite the Puzzle explanation here\n\n::: {#3178618d .cell execution_count=1}\n``` {.python .cell-code}\nwith open('data-2026-09.txt', 'r') as f:\n    inp = f.read().splitlines()\n```\n:::\n\n\nMaybe write an explanation of the solution approach here\n\n::: {#b768fc82 .cell execution_count=2}\n``` {.python .cell-code}\n# here's another python cell for good luck\n```\n:::\n\n\nPaste part two here\n\n",
     "supporting": [
       "2026-09_files"
     ],

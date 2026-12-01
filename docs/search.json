@@ -11,70 +11,118 @@
     "href": "2026/index-2026.html",
     "title": "Advent of Code 2026",
     "section": "",
-    "text": "Day 1 ⭐ ⭐\n\nFind the three most common elements in a list\nFind the three least common elements in the list\n\n\ncollections.Counter.most_common()[3]\ncollection.Counter.most_common()[-3:]\n\nDay 2\n\n\n\n\n\n\n\n\nDay 3\n\n\n\n\n\n\n\n\nDay 4\n\n\n\n\n\n\n\n\nDay 5\n\n\n\n\n\n\n\n\nDay 6\n\n\n\n\n\n\n\n\nDay 7\n\n\n\n\n\n\n\n\nDay 8\n\n\n\n\n\n\n\n\nDay 9\n\n\n\n\n\n\n\n\nDay 10\n\n\n\n\n\n\n\n\nDay 11\n\n\n\n\n\n\n\n\nDay 12"
+    "text": "Day 1 ⭐ ⭐\n\nFind the three most common elements in a list\nFind the three least common elements in the list\n\n\ncollections.Counter.most_common()[3]\ncollection.Counter.most_common()[-3:]\n\nDay 2\n\n\n\n\n\n\n\n\nDay 3\n\n\n\n\n\n\n\n\nDay 4\n\n\n\n\n\n\n\n\nDay 5\n\n\n\n\n\n\n\n\nDay 6\n\n\n\n\n\n\n\n\nDay 7\n\n\n\n\n\n\n\n\nDay 8\n\n\n\n\n\n\n\n\nDay 9\n\n\n\n\n\n\n\n\nDay 10\n\n\n\n\n\n\n\n\nDay 11\n\n\n\n\n\n\n\n\nDay 12",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026"
+    ]
   },
   {
     "objectID": "2026/index-2026.html#solutions-for-2026",
     "href": "2026/index-2026.html#solutions-for-2026",
     "title": "Advent of Code 2026",
     "section": "",
-    "text": "Day 1 ⭐ ⭐\n\nFind the three most common elements in a list\nFind the three least common elements in the list\n\n\ncollections.Counter.most_common()[3]\ncollection.Counter.most_common()[-3:]\n\nDay 2\n\n\n\n\n\n\n\n\nDay 3\n\n\n\n\n\n\n\n\nDay 4\n\n\n\n\n\n\n\n\nDay 5\n\n\n\n\n\n\n\n\nDay 6\n\n\n\n\n\n\n\n\nDay 7\n\n\n\n\n\n\n\n\nDay 8\n\n\n\n\n\n\n\n\nDay 9\n\n\n\n\n\n\n\n\nDay 10\n\n\n\n\n\n\n\n\nDay 11\n\n\n\n\n\n\n\n\nDay 12"
+    "text": "Day 1 ⭐ ⭐\n\nFind the three most common elements in a list\nFind the three least common elements in the list\n\n\ncollections.Counter.most_common()[3]\ncollection.Counter.most_common()[-3:]\n\nDay 2\n\n\n\n\n\n\n\n\nDay 3\n\n\n\n\n\n\n\n\nDay 4\n\n\n\n\n\n\n\n\nDay 5\n\n\n\n\n\n\n\n\nDay 6\n\n\n\n\n\n\n\n\nDay 7\n\n\n\n\n\n\n\n\nDay 8\n\n\n\n\n\n\n\n\nDay 9\n\n\n\n\n\n\n\n\nDay 10\n\n\n\n\n\n\n\n\nDay 11\n\n\n\n\n\n\n\n\nDay 12",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026"
+    ]
   },
   {
     "objectID": "2026/2026-11.html",
     "href": "2026/2026-11.html",
     "title": "2026 Day 11",
     "section": "",
-    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-11.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here"
+    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-11.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 11"
+    ]
   },
   {
     "objectID": "2026/2026-09.html",
     "href": "2026/2026-09.html",
     "title": "2026 Day 9",
     "section": "",
-    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-09.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here"
+    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-09.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 9"
+    ]
   },
   {
     "objectID": "2026/2026-07.html",
     "href": "2026/2026-07.html",
     "title": "2026 Day 7",
     "section": "",
-    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-07.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here"
+    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-07.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 7"
+    ]
   },
   {
     "objectID": "2026/2026-05.html",
     "href": "2026/2026-05.html",
     "title": "2026 Day 5",
     "section": "",
-    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-05.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here"
+    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-05.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 5"
+    ]
   },
   {
     "objectID": "2026/2026-03.html",
     "href": "2026/2026-03.html",
     "title": "2026 Day 3",
     "section": "",
-    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-03.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here"
+    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-03.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 3"
+    ]
   },
   {
     "objectID": "2026/2026-01.html",
     "href": "2026/2026-01.html",
     "title": "2026 Day 1",
     "section": "",
-    "text": "There has been bad weather at the North Pole! If we don’t get supplies in we can’t make Christmas presents!\nLuckily there is a spare giant Christmas train. We are going on a trip.\nWe need to find some apparatuses, gizmos, and contraptions.\nAnalyze your list of IDs. What do you get if you multiply together the three IDs which appear most often?\n\nfrom collections import Counter\nfrom math import prod\n\nwith open('data-2026-01.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nPretty easy with Counter\n\ncnt = Counter(inp)\n\ncomm = cnt.most_common(3)\n\nprod([int(x[0]) for x in comm])\n\n273992372"
+    "text": "There has been bad weather at the North Pole! If we don’t get supplies in we can’t make Christmas presents!\nLuckily there is a spare giant Christmas train. We are going on a trip.\nWe need to find some apparatuses, gizmos, and contraptions.\nAnalyze your list of IDs. What do you get if you multiply together the three IDs which appear most often?\n\nfrom collections import Counter\nfrom math import prod\n\nwith open('data-2026-01.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nPretty easy with Counter\n\ncnt = Counter(inp)\n\ncomm = cnt.most_common(3)\n\nprod([int(x[0]) for x in comm])\n\n273992372",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 1"
+    ]
   },
   {
     "objectID": "2026/2026-01.html#day-1-dusty-shed",
     "href": "2026/2026-01.html#day-1-dusty-shed",
     "title": "2026 Day 1",
     "section": "",
-    "text": "There has been bad weather at the North Pole! If we don’t get supplies in we can’t make Christmas presents!\nLuckily there is a spare giant Christmas train. We are going on a trip.\nWe need to find some apparatuses, gizmos, and contraptions.\nAnalyze your list of IDs. What do you get if you multiply together the three IDs which appear most often?\n\nfrom collections import Counter\nfrom math import prod\n\nwith open('data-2026-01.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nPretty easy with Counter\n\ncnt = Counter(inp)\n\ncomm = cnt.most_common(3)\n\nprod([int(x[0]) for x in comm])\n\n273992372"
+    "text": "There has been bad weather at the North Pole! If we don’t get supplies in we can’t make Christmas presents!\nLuckily there is a spare giant Christmas train. We are going on a trip.\nWe need to find some apparatuses, gizmos, and contraptions.\nAnalyze your list of IDs. What do you get if you multiply together the three IDs which appear most often?\n\nfrom collections import Counter\nfrom math import prod\n\nwith open('data-2026-01.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nPretty easy with Counter\n\ncnt = Counter(inp)\n\ncomm = cnt.most_common(3)\n\nprod([int(x[0]) for x in comm])\n\n273992372",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 1"
+    ]
   },
   {
     "objectID": "2026/2026-01.html#part-two",
     "href": "2026/2026-01.html#part-two",
     "title": "2026 Day 1",
     "section": "— Part Two —",
-    "text": "— Part Two —\nWe also need to find some thingamabobs, thingsmajigs, and screws.\nAnalyze your list of IDs again. What do you get if you multiply together the three IDs which appear least often?\n\nlst = cnt.most_common()[-3:]\n\nprod([int(x[0]) for x in lst])\n\n100606968"
+    "text": "— Part Two —\nWe also need to find some thingamabobs, thingsmajigs, and screws.\nAnalyze your list of IDs again. What do you get if you multiply together the three IDs which appear least often?\n\nlst = cnt.most_common()[-3:]\n\nprod([int(x[0]) for x in lst])\n\n100606968",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 1"
+    ]
   },
   {
     "objectID": "2025/2025-12.html",
@@ -5263,41 +5311,71 @@
     "href": "2026/2026-02.html",
     "title": "2026 Day 2",
     "section": "",
-    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-02.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here"
+    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-02.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 2"
+    ]
   },
   {
     "objectID": "2026/2026-04.html",
     "href": "2026/2026-04.html",
     "title": "2026 Day 4",
     "section": "",
-    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-04.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here"
+    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-04.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 4"
+    ]
   },
   {
     "objectID": "2026/2026-06.html",
     "href": "2026/2026-06.html",
     "title": "2026 Day 6",
     "section": "",
-    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-06.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here"
+    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-06.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 6"
+    ]
   },
   {
     "objectID": "2026/2026-08.html",
     "href": "2026/2026-08.html",
     "title": "2026 Day 8",
     "section": "",
-    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-08.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here"
+    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-08.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 8"
+    ]
   },
   {
     "objectID": "2026/2026-10.html",
     "href": "2026/2026-10.html",
     "title": "2026 Day 10",
     "section": "",
-    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-10.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here"
+    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-10.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 10"
+    ]
   },
   {
     "objectID": "2026/2026-12.html",
     "href": "2026/2026-12.html",
     "title": "2026 Day 12",
     "section": "",
-    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-12.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here"
+    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-12.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 12"
+    ]
   }
 ]

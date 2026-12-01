@@ -42,5 +42,6 @@ website:
         contents: "2024/*"
       - section: 2025/index-2025.qmd
         contents: "2025/*"  
-
+      - section: 2026/index-2026.qmd
+        contents: "2026/*"  
 
