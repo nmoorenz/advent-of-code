@@ -1,0 +1,113 @@
+---
+title: Advent of Code 2026
+---
+
+## Solutions for 2026
+
+[Day 1](2026-01.qmd)
+
+1.  Find the three most common elements in a list
+2.  Find the three least common elements in the list
+
+-   collections.Counter.most_common()[3]
+-   collection.Counter.most_common()[-3:]
+
+
+[Day 2](2026-02.qmd)
+
+1.  
+2.  
+
+-   
+-   
+
+
+[Day 3](2026-03.qmd)
+
+1.  
+2.  
+
+-   
+-   
+
+
+[Day 4](2026-04.qmd)
+
+1.  
+2.  
+
+-   
+-   
+
+
+[Day 5](2026-05.qmd)
+
+1.  
+2.  
+
+-   
+-   
+
+
+[Day 6](2026-06.qmd)
+
+1.  
+2.  
+
+-   
+-   
+
+
+[Day 7](2026-07.qmd)
+
+1.  
+2.  
+
+-   
+-   
+
+
+[Day 8](2026-08.qmd)
+
+1.  
+2.  
+
+-   
+-   
+
+
+[Day 9](2026-09.qmd)
+
+1.  
+2.  
+
+-   
+-   
+
+
+[Day 10](2026-10.qmd)
+
+1.  
+2.  
+
+-   
+-   
+
+
+[Day 11](2026-11.qmd)
+
+1.  
+2.  
+
+-   
+-   
+
+
+[Day 12](2026-12.qmd)
+
+1.  
+2.  
+
+-   
+-   
+

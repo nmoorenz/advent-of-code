@@ -7,7 +7,7 @@ editor: visual
 
 Write the Puzzle explanation here
 
-```{r}
+```{code}
 
 library(tidyverse)
 
@@ -18,7 +18,7 @@ x <- readLines(my_file)
 
 Maybe write an explanation of the solution approach here
 
-```{r}
+```{code}
 # here's another R cell for good luck
 
 ```

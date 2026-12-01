@@ -13,26 +13,34 @@ import sys
 import os 
 
 year = sys.argv[1]
-days = 25
+codetype = sys.argv[2] # python or r
+days = 12
+
+if codetype == 'python':
+    qmdtype = 'template-py.txt'
+else: 
+    qmdtype = 'template-r.txt'
 
 # create folder for the year 
 if not os.path.exists(year):
     os.makedirs(year)
     
 # read in the template
-with open(f'template-r.txt', 'r') as f:
+with open(qmdtype, 'r') as f:
     qmd_file = f.read()
 
 # loop through and create text files
 for i in range(1, days+1):
     this_txt = f"{year}/data-{year}-{i:02d}.txt"
     this_qmd = f"{year}/{year}-{i:02d}.qmd"
+    # create data input files
     if not os.path.exists(this_txt):
         with open(this_txt, "w") as f:
             pass
+    # create qmd files
     if not os.path.exists(this_qmd):
         with open(this_qmd, "w") as f:
-            f.write(qmd_file.format(x=i, year=year, r="{r}"))
+            f.write(qmd_file.format(x=i, year=year, code=f'{{{codetype}}}'))
 
 # create the overall readme file with notes for each day and part
 readme = """

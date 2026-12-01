@@ -49,11 +49,11 @@ Language: Python
 
 [Day 6](2024-06.qmd) ⭐ 
 
-1.  
-2.  
+1.  Track the guard and see how many spaces they visit
+2.  How many different positions for a blocker will make the guard walk in a loop?
 
--   
--   
+-   Create a grid and some functions, then keep the guard moving. 
+-   Use basically the same setup, and see if loops are created. 
 
 
 [Day 7](2024-07.qmd) ⭐ 

@@ -7,7 +7,7 @@ editor: visual
 
 Write the Puzzle explanation here
 
-```{python}
+```{code}
 
 with open('data-{year}-{x:02d}.txt', 'r') as f:
     inp = f.read().splitlines()
@@ -16,7 +16,7 @@ with open('data-{year}-{x:02d}.txt', 'r') as f:
 
 Maybe write an explanation of the solution approach here
 
-```{python}
+```{code}
 # here's another python cell for good luck
 
 ```
