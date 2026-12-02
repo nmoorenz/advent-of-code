@@ -13,13 +13,14 @@ title: Advent of Code 2026
 -   collection.Counter.most_common()[-3:]
 
 
-[Day 2](2026-02.qmd)
+[Day 2](2026-02.qmd) ⭐ ⭐
 
-1.  
-2.  
+1.  Find the distance travelled between different waypoints
+2.  Maximise the distance from the given waypoints
 
--   
--   
+-   Create a function and iterate through the things
+-   We can do some counting again, because going to the same thing is the max
+-   But make sure that we count the groups correctly
 
 
 [Day 3](2026-03.qmd)

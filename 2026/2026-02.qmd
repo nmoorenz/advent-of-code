@@ -5,20 +5,87 @@ format: html
 editor: visual
 ---
 
-Write the Puzzle explanation here
+## --- Day 2: Fulminating Farmland ---
+
+First stop on the train trip and we stop at a farm that also collects thunder.
+
+There is also a robot that has a program to visit the farm waypoints in somewhat of a rainbow configuration: `roygbv`
+
+However, the robot's actual program is much longer. *Starting at a red waypoint, what distance would the program cause the robot to travel?*
 
 ```{python}
 
 with open('data-2026-02.txt', 'r') as f:
-    inp = f.read().splitlines()
+    inp = f.read()
 
+inp = 'r' + inp
 ```
 
-Maybe write an explanation of the solution approach here
+So, we need to iterate through and find the distance. Two options for solving this:
+
+1.  Create a function that splits a doubled list i.e. `roygbvroygbv` and then goes from the current item and finds the distance to the next item, or,
+2.  Create a dictionary with all pairs that also has the distance, so I can simply reference that when iterating.
+
+Why not both?
 
 ```{python}
-# here's another python cell for good luck
 
+def dist(a,b): 
+    ways = 'roygbvroygbv'
+    ways2 = ways[ways.index(a)+1:]
+    num = ways2.index(b)+1
+    return num
+
+summer = 0
+
+for e,i in enumerate(inp):
+    # print(e,i)
+    if e == len(inp)-1: 
+        # reached the end
+        # print('breaking')
+        break
+    else: 
+        # print(e,i)
+        summer += dist(inp[e],inp[e+1])
+ 
+print(summer)  
 ```
 
-Paste part two here
+I'm not worried about the alternative for now
+
+## --- Part Two ---
+
+Use the Elves' trick to rearrange the instructions in the program. Starting at a red waypoint, *what distance would the rearranged program cause the robot to travel?*
+
+```{python}
+
+# roygbv
+
+from collections import Counter
+
+# inp = 'roygbvroygbvroygbv'
+
+cnt = Counter(inp)
+
+# r to v to b to g to y to o
+(5*5 + 
+(cnt['r'])*6 + 
+cnt['v']*6 + 
+cnt['b']*6 + 
+cnt['g']*6 + 
+cnt['y']*6 +
+cnt['o']*6)
+
+# right answer for someone else 
+
+(5*5 + 
+(cnt['r']-1)*6 + 
+(cnt['v']-1)*6 + 
+(cnt['b']-1)*6 + 
+(cnt['g']-1)*6 + 
+(cnt['y']-1)*6 +
+(cnt['o']-1)*6
+)
+
+
+```

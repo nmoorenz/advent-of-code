@@ -11,7 +11,7 @@
     "href": "2026/index-2026.html",
     "title": "Advent of Code 2026",
     "section": "",
-    "text": "Day 1 ⭐ ⭐\n\nFind the three most common elements in a list\nFind the three least common elements in the list\n\n\ncollections.Counter.most_common()[3]\ncollection.Counter.most_common()[-3:]\n\nDay 2\n\n\n\n\n\n\n\n\nDay 3\n\n\n\n\n\n\n\n\nDay 4\n\n\n\n\n\n\n\n\nDay 5\n\n\n\n\n\n\n\n\nDay 6\n\n\n\n\n\n\n\n\nDay 7\n\n\n\n\n\n\n\n\nDay 8\n\n\n\n\n\n\n\n\nDay 9\n\n\n\n\n\n\n\n\nDay 10\n\n\n\n\n\n\n\n\nDay 11\n\n\n\n\n\n\n\n\nDay 12",
+    "text": "Day 1 ⭐ ⭐\n\nFind the three most common elements in a list\nFind the three least common elements in the list\n\n\ncollections.Counter.most_common()[3]\ncollection.Counter.most_common()[-3:]\n\nDay 2 ⭐ ⭐\n\nFind the distance travelled between different waypoints\nMaximise the distance from the given waypoints\n\n\nCreate a function and iterate through the things\nWe can do some counting again, because going to the same thing is the max\nBut make sure that we count the groups correctly\n\nDay 3\n\n\n\n\n\n\n\n\nDay 4\n\n\n\n\n\n\n\n\nDay 5\n\n\n\n\n\n\n\n\nDay 6\n\n\n\n\n\n\n\n\nDay 7\n\n\n\n\n\n\n\n\nDay 8\n\n\n\n\n\n\n\n\nDay 9\n\n\n\n\n\n\n\n\nDay 10\n\n\n\n\n\n\n\n\nDay 11\n\n\n\n\n\n\n\n\nDay 12",
     "crumbs": [
       "Home",
       "Advent of Code 2026"
@@ -22,7 +22,7 @@
     "href": "2026/index-2026.html#solutions-for-2026",
     "title": "Advent of Code 2026",
     "section": "",
-    "text": "Day 1 ⭐ ⭐\n\nFind the three most common elements in a list\nFind the three least common elements in the list\n\n\ncollections.Counter.most_common()[3]\ncollection.Counter.most_common()[-3:]\n\nDay 2\n\n\n\n\n\n\n\n\nDay 3\n\n\n\n\n\n\n\n\nDay 4\n\n\n\n\n\n\n\n\nDay 5\n\n\n\n\n\n\n\n\nDay 6\n\n\n\n\n\n\n\n\nDay 7\n\n\n\n\n\n\n\n\nDay 8\n\n\n\n\n\n\n\n\nDay 9\n\n\n\n\n\n\n\n\nDay 10\n\n\n\n\n\n\n\n\nDay 11\n\n\n\n\n\n\n\n\nDay 12",
+    "text": "Day 1 ⭐ ⭐\n\nFind the three most common elements in a list\nFind the three least common elements in the list\n\n\ncollections.Counter.most_common()[3]\ncollection.Counter.most_common()[-3:]\n\nDay 2 ⭐ ⭐\n\nFind the distance travelled between different waypoints\nMaximise the distance from the given waypoints\n\n\nCreate a function and iterate through the things\nWe can do some counting again, because going to the same thing is the max\nBut make sure that we count the groups correctly\n\nDay 3\n\n\n\n\n\n\n\n\nDay 4\n\n\n\n\n\n\n\n\nDay 5\n\n\n\n\n\n\n\n\nDay 6\n\n\n\n\n\n\n\n\nDay 7\n\n\n\n\n\n\n\n\nDay 8\n\n\n\n\n\n\n\n\nDay 9\n\n\n\n\n\n\n\n\nDay 10\n\n\n\n\n\n\n\n\nDay 11\n\n\n\n\n\n\n\n\nDay 12",
     "crumbs": [
       "Home",
       "Advent of Code 2026"
@@ -5311,7 +5311,7 @@
     "href": "2026/2026-02.html",
     "title": "2026 Day 2",
     "section": "",
-    "text": "Write the Puzzle explanation here\n\nwith open('data-2026-02.txt', 'r') as f:\n    inp = f.read().splitlines()\n\nMaybe write an explanation of the solution approach here\n\n# here's another python cell for good luck\n\nPaste part two here",
+    "text": "First stop on the train trip and we stop at a farm that also collects thunder.\nThere is also a robot that has a program to visit the farm waypoints in somewhat of a rainbow configuration: roygbv\nHowever, the robot’s actual program is much longer. Starting at a red waypoint, what distance would the program cause the robot to travel?\n\nwith open('data-2026-02.txt', 'r') as f:\n    inp = f.read()\n\ninp = 'r' + inp\n\nSo, we need to iterate through and find the distance. Two options for solving this:\n\nCreate a function that splits a doubled list i.e. roygbvroygbv and then goes from the current item and finds the distance to the next item, or,\nCreate a dictionary with all pairs that also has the distance, so I can simply reference that when iterating.\n\nWhy not both?\n\ndef dist(a,b): \n    ways = 'roygbvroygbv'\n    ways2 = ways[ways.index(a)+1:]\n    num = ways2.index(b)+1\n    return num\n\nsummer = 0\n\nfor e,i in enumerate(inp):\n    # print(e,i)\n    if e == len(inp)-1: \n        # reached the end\n        # print('breaking')\n        break\n    else: \n        # print(e,i)\n        summer += dist(inp[e],inp[e+1])\n \nprint(summer)  \n\n3681\n\n\nI’m not worried about the alternative for now",
     "crumbs": [
       "Home",
       "Advent of Code 2026",
@@ -5376,6 +5376,30 @@
       "Home",
       "Advent of Code 2026",
       "2026 Day 12"
+    ]
+  },
+  {
+    "objectID": "2026/2026-02.html#day-2-fulminating-farmland",
+    "href": "2026/2026-02.html#day-2-fulminating-farmland",
+    "title": "2026 Day 2",
+    "section": "",
+    "text": "First stop on the train trip and we stop at a farm that also collects thunder.\nThere is also a robot that has a program to visit the farm waypoints in somewhat of a rainbow configuration: roygbv\nHowever, the robot’s actual program is much longer. Starting at a red waypoint, what distance would the program cause the robot to travel?\n\nwith open('data-2026-02.txt', 'r') as f:\n    inp = f.read()\n\ninp = 'r' + inp\n\nSo, we need to iterate through and find the distance. Two options for solving this:\n\nCreate a function that splits a doubled list i.e. roygbvroygbv and then goes from the current item and finds the distance to the next item, or,\nCreate a dictionary with all pairs that also has the distance, so I can simply reference that when iterating.\n\nWhy not both?\n\ndef dist(a,b): \n    ways = 'roygbvroygbv'\n    ways2 = ways[ways.index(a)+1:]\n    num = ways2.index(b)+1\n    return num\n\nsummer = 0\n\nfor e,i in enumerate(inp):\n    # print(e,i)\n    if e == len(inp)-1: \n        # reached the end\n        # print('breaking')\n        break\n    else: \n        # print(e,i)\n        summer += dist(inp[e],inp[e+1])\n \nprint(summer)  \n\n3681\n\n\nI’m not worried about the alternative for now",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 2"
+    ]
+  },
+  {
+    "objectID": "2026/2026-02.html#part-two",
+    "href": "2026/2026-02.html#part-two",
+    "title": "2026 Day 2",
+    "section": "— Part Two —",
+    "text": "— Part Two —\nUse the Elves’ trick to rearrange the instructions in the program. Starting at a red waypoint, what distance would the rearranged program cause the robot to travel?\n\n# roygbv\n\nfrom collections import Counter\n\n# inp = 'roygbvroygbvroygbv'\n\ncnt = Counter(inp)\n\n# r to v to b to g to y to o\n(5*5 + \n(cnt['r'])*6 + \ncnt['v']*6 + \ncnt['b']*6 + \ncnt['g']*6 + \ncnt['y']*6 +\ncnt['o']*6)\n\n# right answer for someone else \n\n(5*5 + \n(cnt['r']-1)*6 + \n(cnt['v']-1)*6 + \n(cnt['b']-1)*6 + \n(cnt['g']-1)*6 + \n(cnt['y']-1)*6 +\n(cnt['o']-1)*6\n)\n\n5935",
+    "crumbs": [
+      "Home",
+      "Advent of Code 2026",
+      "2026 Day 2"
     ]
   }
 ]
